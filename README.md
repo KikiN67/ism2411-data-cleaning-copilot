@@ -16,22 +16,3 @@ data/processed/sales_data_clean.csv
 
 4. A preview of the first few rows will be printed in the terminal.
 Sample Output
-
-## Sample Data
-
-### Before Cleaning
-| ProdName       | CATEGORY           | Price | qty | date_sold  |
-|----------------|------------------|-------|-----|------------|
-| USB Cable      | "Electronics"     | 7.99  | 3   | 2024-01-02 |
-| usb cable      | " electronics "  | 7.99  | -1  | 2024-01-02 |
-| Laptop Stand   | "Office"          | 0     | 2   | 2024-01-03 |
-| Laptop Stand   | "Office Supplies" | 24.99 |     | 2024-01-03 |
-
-### After Cleaning
-| prodname       | category         | price  | qty | date_sold  |
-|----------------|-----------------|--------|-----|------------|
-| USB Cable      | Electronics     | 7.99   | 3   | 2024-01-02 |
-| usb cable      | electronics     | 7.99   | 1   | 2024-01-02 |
-| Laptop Stand   | Office          | 0.00   | 2   | 2024-01-03 |
-| Laptop Stand   | Office Supplies | 24.99  | 0   | 2024-01-03 |
-
